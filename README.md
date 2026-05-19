@@ -1,16 +1,18 @@
-## Hi there 👋
+# IT & Infrastructure Learner
 
-<!--
-**Yab-Pro/Yab-Pro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am focused on building practical skills in Linux, automation, and infrastructure engineering through hands-on projects.
 
-Here are some ideas to get you started:
+## Current Focus
+- Linux system administration
+- Bash scripting
+- Docker
+- Infrastructure automation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Project
+Automated Linux Server Setup (Nginx + Docker + Bash)
+
+## Learning Approach
+I learn by building real systems, not just theory.
+
+## Goal
+To become a strong IT specialist through consistent practical work and real-world projects.
